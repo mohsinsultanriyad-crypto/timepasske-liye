@@ -1,0 +1,11 @@
+{
+  "appId": "com.adsmart.hub",
+  "appName": "AdSmart Hub",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "AdMob": {
+      "appId": "ca-app-pub-2807579557491422~2875345541"
+    }
+  }
+}
